@@ -1,5 +1,9 @@
 # Clay Scene Visual Consistency Brief Skill for Gemini
 
+![Animated demo](demo.gif)
+
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+
 A clay scene visual consistency brief skill for Gemini that keeps clay characters, colors, and lighting consistent across stop-motion scenes.
 
 This clay scene visual consistency brief is for creators and builders who use Gemini and need a repeatable workflow instead of a one-off prompt. It solves this problem: You need a repeatable clay scene visual consistency brief workflow instead of improvising each time.
